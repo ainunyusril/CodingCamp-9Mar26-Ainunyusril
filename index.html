@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Productivity Dashboard</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="dashboard">
+    <!-- Greeting Display Section -->
+    <section id="greeting-section" class="component">
+      <div id="time-display"></div>
+      <div id="date-display"></div>
+      <div id="greeting-message"></div>
+    </section>
+
+    <!-- Focus Timer Section -->
+    <section id="timer-section" class="component">
+      <div id="timer-display">25:00</div>
+      <div id="timer-controls">
+        <button id="timer-start">Start</button>
+        <button id="timer-stop">Stop</button>
+        <button id="timer-reset">Reset</button>
+      </div>
+      <div id="timer-complete" class="hidden">Time's up!</div>
+    </section>
+
+    <!-- Task List Section -->
+    <section id="task-section" class="component">
+      <h2>Tasks</h2>
+      <form id="task-form">
+        <input type="text" id="task-input" placeholder="Add a new task..." maxlength="500">
+        <button type="submit">Add</button>
+      </form>
+      <ul id="task-list"></ul>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section id="links-section" class="component">
+      <h2>Quick Links</h2>
+      <form id="link-form">
+        <input type="text" id="link-name" placeholder="Link name" maxlength="50">
+        <input type="url" id="link-url" placeholder="https://example.com">
+        <button type="submit">Add Link</button>
+      </form>
+      <div id="links-container"></div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
